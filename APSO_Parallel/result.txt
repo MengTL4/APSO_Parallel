@@ -1,0 +1,11 @@
+E:\project\python\Adaptive-Particle-Swarm-Optimization\.venv\Scripts\python.exe E:\project\python\Adaptive-Particle-Swarm-Optimization\APSO_Parallel\main.py
+开始并行APSO优化...
+参数设置: D=100, P=1000, G=500, run_times=1
+总共需要运行 1 次 × 36 个基准函数 = 36 次优化
+------------------------------------------------------------
+完成运行 1/1
+------------------------------------------------------------
+并行APSO优化完成！结果已保存到CSV文件。
+总运行时间: 236.68 秒 (3.94 分钟)
+平均每次运行时间: 236.68 秒
+平均每个基准函数时间: 6.57 秒
